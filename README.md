@@ -15,6 +15,7 @@ A website from the Baylor Center for Global Engagement (CGE) for spouses and dep
 
 ```
 START-HERE.html            plain-language guide with screenshots and demo video
+RESOURCES.md / .csv        every link, church and event on the site in one list
 frontend/                  public site, plain HTML/CSS/JS, no build step
   index.html
   css/style.css
